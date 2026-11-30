@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href=".\material\logo.png" />
+    <link rel="icon" href="material/logo.png" />
     <title>Spotify - Web Player: Music for everyone</title>
     <link
       rel="stylesheet"
@@ -21,9 +21,10 @@
 
   <body>
     <div class="container">
+      <!-- Desktop navbar -->
       <nav class="nav-desktop">
         <div class="part1">
-          <div class="logo"><img src="material\logo.png" alt="spotify" /></div>
+          <div class="logo"><img src="material/logo.png" alt="spotify" /></div>
         </div>
         <div class="part2">
           <div class="home">
@@ -38,7 +39,7 @@
             </div>
             <div class="icons">
               <div class="vertical-bar">|</div>
-              <div><img src="material/ic.png" alt="" /></div>
+              <div><img src="material/ic.png" alt="browse" /></div>
             </div>
           </div>
         </div>
@@ -56,7 +57,26 @@
           </div>
         </div>
       </nav>
-      <nav class="nav-mobile"></nav>
+
+      <!-- Mobile bottom navbar -->
+      <nav class="nav-mobile">
+        <div>
+          <i class="fa-solid fa-house"></i>
+          <p>Home</p>
+        </div>
+        <div>
+          <span class="material-symbols-outlined">search</span>
+          <p>Search</p>
+        </div>
+        <div>
+          <img src="material/library_icon.png" alt="library" height="24" />
+          <p>Your Library</p>
+        </div>
+        <div>
+          <i class="fa-solid fa-circle-arrow-down"></i>
+          <p>Install App</p>
+        </div>
+      </nav>
 
       <div class="main">
         <div class="left">
@@ -65,15 +85,146 @@
             <div class="plus"><i class="fa-solid fa-plus" id="plus"></i></div>
           </div>
         </div>
-        <div class="right"></div>
+
+        <div class="right">
+          <!-- Recently played -->
+          <div class="recent">
+            <div class="recentitems">
+              <div class="card">
+                <div class="img">
+                  <img src="material/recent1.jpeg" alt="Recent 1" />
+                </div>
+                <div class="title">Liked Songs</div>
+              </div>
+              <div class="card">
+                <div class="img">
+                  <img src="material/recent2.jpg" alt="Recent 2" />
+                </div>
+                <div class="title">Daily Mix 1</div>
+              </div>
+              <div class="card">
+                <div class="img">
+                  <img src="material/recent3.jpg" alt="Recent 3" />
+                </div>
+                <div class="title">Chill Vibes</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Popular artists -->
+          <div class="artists-part">
+            <h2>Popular artists</h2>
+            <div class="apara">Show all</div>
+            <div class="artists">
+              <div class="artist">
+                <div class="img">
+                  <img src="material/artist0.webp" alt="Artist 1" />
+                </div>
+                <div class="title">Arijit Singh</div>
+                <div class="apara">Artist</div>
+              </div>
+              <div class="artist">
+                <div class="img">
+                  <img src="material/artist2.webp" alt="Artist 2" />
+                </div>
+                <div class="title">Shreya Ghoshal</div>
+                <div class="apara">Artist</div>
+              </div>
+              <div class="artist">
+                <div class="img">
+                  <img src="material/artist3.jpeg" alt="Artist 3" />
+                </div>
+                <div class="title">Pritam</div>
+                <div class="apara">Artist</div>
+              </div>
+              <div class="artist">
+                <div class="img">
+                  <img src="material/artist4.jpeg" alt="Artist 4" />
+                </div>
+                <div class="title">A. R. Rahman</div>
+                <div class="apara">Artist</div>
+              </div>
+              <div class="artist">
+                <div class="img">
+                  <img src="material/artist5.jpg" alt="Artist 5" />
+                </div>
+                <div class="title">Sonu Nigam</div>
+                <div class="apara">Artist</div>
+              </div>
+              <div class="artist">
+                <div class="img">
+                  <img src="material/artist6.jpeg" alt="Artist 6" />
+                </div>
+                <div class="title">Neha Kakkar</div>
+                <div class="apara">Artist</div>
+              </div>
+              <div class="artist">
+                <div class="img">
+                  <img src="material/artist7.jpeg" alt="Artist 7" />
+                </div>
+                <div class="title">Jubin Nautiyal</div>
+                <div class="apara">Artist</div>
+              </div>
+              <div class="artist">
+                <div class="img">
+                  <img src="material/artist8.jpeg" alt="Artist 8" />
+                </div>
+                <div class="title">Badshah</div>
+                <div class="apara">Artist</div>
+              </div>
+              <div class="artist">
+                <div class="img">
+                  <img src="material/artist08.jpg" alt="Artist 9" />
+                </div>
+                <div class="title">Diljit Dosanjh</div>
+                <div class="apara">Artist</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured charts -->
+          <div class="featured-chart">
+            <h2>Featured Charts</h2>
+            <div class="items">
+              <div class="item">
+                <div class="img">
+                  <img src="material/feature1.jpeg" alt="Top 50 - Global" />
+                </div>
+                <div class="caption">Top 50 - Global<br />Your daily update of the most played tracks.</div>
+              </div>
+              <div class="item">
+                <div class="img">
+                  <img src="material/feature2.jpeg" alt="Top 50 - India" />
+                </div>
+                <div class="caption">Top 50 - India<br />The hottest tracks in India right now.</div>
+              </div>
+              <div class="item">
+                <div class="img">
+                  <img src="material/feature3.jpg" alt="Viral 50" />
+                </div>
+                <div class="caption">Viral 50 - Global<br />Most viral tracks right now.</div>
+              </div>
+              <div class="item">
+                <div class="img">
+                  <img src="material/feature4.jpg" alt="Hot Hits" />
+                </div>
+                <div class="caption">Today's Top Hits<br />The biggest songs of the moment.</div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
+
+      <!-- Player bar -->
       <div class="playbar">
         <div id="playbar">
           <div class="play-controls">
-            <img src="" alt="">
+            <img class="controls" src="material/backward_icon.png" alt="previous" />
+            <img class="controls play" src="material/play_musicbar.png" alt="play" />
+            <img class="controls" src="material/forward_icon.png" alt="next" />
           </div>
           <div class="progress-bar">
-            <input type="range">
+            <input type="range" min="0" max="100" value="0" />
           </div>
         </div>
       </div>
