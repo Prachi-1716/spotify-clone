@@ -208,7 +208,7 @@ body {
   background-color:  #121212;
   padding: 16px 30px;
   font-family: sans-serif,'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial;
-  overflow: scroll;
+  overflow: auto;
   display: flex;
   flex-direction: column;
   gap: 15spx;
@@ -217,7 +217,7 @@ body {
   height: 193.5px;
   margin-top: 5px;
   display: flex;
-  overflow: scroll;
+  overflow: auto;
 }
 .card{
   height: 193.5px;
@@ -249,7 +249,8 @@ body {
 }
 .artists{
   display: flex; 
-  overflow: scroll;
+  overflow: auto;
+  scrollbar-width: none;
 }
 .artist{
   width: 195.5;
@@ -276,7 +277,7 @@ body {
 }
 .featured-chart .items{
   height: 245.9px;
-  overflow: scroll;
+  overflow: auto;
   display: flex;
 }
 .featured-chart .item{
